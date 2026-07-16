@@ -1,0 +1,3 @@
+FDHNet incorporates a Wavelet-based Frequency Information Decoupling (WFID) module for adaptive selection of informative frequency bands, a Hypergraph-based Spatial Correlation Enhancement (HSCE) module for higher-order spatial modeling across multiple pixels, an Adaptive Information Distribution (AID) mechanism for multi-scale feature fusion, and edge-assisted supervision for boundary refinement.
+
+This repository provides PyTorch implementations of FDHNet's core modules, along with selected training and inference code. The provided code is developed based on the open-source [MMSegmentation](https://github.com/open-mmlab/mmsegmentation) framework. MMSegmentation and all third-party components remain subject to their respective licenses and copyrights.
